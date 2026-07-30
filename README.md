@@ -37,11 +37,12 @@ npm i
 
 cd deps
 
-g
+# 克隆我的 fork
+git clone https://github.com/roj234/faiss-mingw faiss
 
 cd ..
 
-# 1. 生成 unity 文件 (扫描源码, 自动生成)
+# 1. 生成 unity 文件
 node build.mjs gen
 
 # 2. 编译
